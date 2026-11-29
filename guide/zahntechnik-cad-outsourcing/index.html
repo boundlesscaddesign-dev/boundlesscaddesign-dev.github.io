@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAD-Outsourcing in der Zahntechnik: Leitfaden für Dentallabore — BoundlessCAD</title>
+<meta name="description" content="Zahntechnik CAD-Outsourcing: wann sich externe exocad-Konstruktion lohnt, was sie kostet, welche Dateien nötig sind und wie Sie Qualität vor dem Fräsen prüfen.">
+<link rel="canonical" href="https://boundlesscaddesign-dev.github.io/guide/zahntechnik-cad-outsourcing/">
+<meta property="og:title" content="CAD-Outsourcing in der Zahntechnik: Leitfaden für Dentallabore">
+<meta property="og:description" content="Wann sich externe exocad-Konstruktion lohnt, was sie kostet und wie Sie die Qualität vor dem Fräsen prüfen.">
+<meta property="og:image" content="https://boundlesscaddesign-dev.github.io/img/case17_full.jpg">
+<meta property="og:url" content="https://boundlesscaddesign-dev.github.io/guide/zahntechnik-cad-outsourcing/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1826">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../cases/shared.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "CAD-Outsourcing in der Zahntechnik: Leitfaden für Dentallabore", "description": "Zahntechnik CAD-Outsourcing: wann sich externe exocad-Konstruktion lohnt, was sie kostet, welche Dateien nötig sind und wie Sie Qualität vor dem Fräsen prüfen.", "author": {"@type": "Organization", "name": "BoundlessCAD", "url": "https://boundlesscaddesign-dev.github.io/"}, "publisher": {"@type": "Organization", "name": "BoundlessCAD", "url": "https://boundlesscaddesign-dev.github.io/"}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "mainEntityOfPage": "https://boundlesscaddesign-dev.github.io/guide/zahntechnik-cad-outsourcing/", "image": "https://boundlesscaddesign-dev.github.io/img/case17_full.jpg", "inLanguage": "de"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was bedeutet CAD-Outsourcing in der Zahntechnik?", "acceptedAnswer": {"@type": "Answer", "text": "Das Labor scannt, fräst, druckt und finisht weiter selbst, gibt aber den Konstruktionsschritt in exocad DentalCAD an einen externen Konstrukteur ab. Es sendet Scans und Auftrag und erhält produktionsfertige STL-Dateien und das exocad-Projekt zurück."}}, {"@type": "Question", "name": "Was kostet externe exocad-Konstruktion?", "acceptedAnswer": {"@type": "Answer", "text": "Abgerechnet wird meist pro Einheit bei Kronen und Brücken und pro Kiefer oder Fall bei Vollbögen und Bohrschablonen. Bei BoundlessCAD: Krone/Brückenglied 6,40 USD, Implantatkrone oder individuelles Abutment 9,10 USD, Vollbogen auf Implantaten 88 USD pro Kiefer, Aufbissschiene 12 USD, Bohrschablone ab 86,50 USD. Der erste Fall ist kostenlos."}}, {"@type": "Question", "name": "Verliert das Labor die Kontrolle über die Konstruktion?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht, wenn das komplette exocad-Projekt mitgeliefert wird. Dann kann das eigene Team Ränder, Kontakte, Okklusion und Mindeststärken selbst öffnen, prüfen und vor dem Fräsen anpassen."}}, {"@type": "Question", "name": "Welche Dateien braucht ein externer Konstrukteur?", "acceptedAnswer": {"@type": "Answer", "text": "Präparierten Kiefer, Gegenkiefer und Bissregistrierung als STL oder PLY oder ein komplettes exocad-Projekt, dazu Zahnnummern, Art der Versorgung, Material und Farbe. Bei Implantaten zusätzlich Implantatsystem, Plattform und Scanbody. Statt Patientennamen nur einen Fallcode verwenden."}}, {"@type": "Question", "name": "Ist CAD-Outsourcing ein Ersatz für eigene Konstrukteure?", "acceptedAnswer": {"@type": "Answer", "text": "Für die meisten Labore nicht. Sinnvoll ist es als Überlauf-Kapazität für Spitzenwochen, Urlaub und Krankheit, als Überbrückung bis eine offene Stelle besetzt ist, oder für seltene Fallarten wie Vollbögen und Bohrschablonen."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BoundlessCAD", "item": "https://boundlesscaddesign-dev.github.io/de/"}, {"@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://boundlesscaddesign-dev.github.io/guide/"}, {"@type": "ListItem", "position": 3, "name": "CAD-Outsourcing in der Zahntechnik", "item": "https://boundlesscaddesign-dev.github.io/guide/zahntechnik-cad-outsourcing/"}]}]}
+</script>
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,24,38,.85);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:0 auto;padding:0 22px;height:66px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.bar nav{display:flex;gap:8px}
+article{max-width:760px;margin:0 auto;padding:56px 22px 40px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.07;letter-spacing:-1.3px;margin:14px 0 16px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:30px}
+.tldr{background:var(--panel);border:1px solid rgba(127,209,199,.25);border-radius:18px;padding:22px 24px;margin:0 0 34px}
+.tldr b{color:var(--mint)}
+.tldr ul{margin:10px 0 0 18px;display:grid;gap:6px;color:#dce7ee}
+h2{font-size:27px;letter-spacing:-.5px;margin:42px 0 12px}
+h3{font-size:19px;margin:24px 0 8px;color:var(--mint)}
+p,li{color:#c9d6df;font-size:16.5px;line-height:1.7}
+p{margin:0 0 14px}
+ul.b,ol.b{margin:0 0 16px 22px;display:grid;gap:6px}
+table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--mint);font-size:13px;letter-spacing:1px;text-transform:uppercase}
+td{color:#dce7ee}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+a.in{color:var(--teal);font-weight:700;border-bottom:1px solid rgba(127,209,199,.4)}
+.cta{margin:46px 0 10px;padding:28px;border-radius:20px;background:linear-gradient(135deg,#12324a,#0f2033);border:1px solid rgba(127,209,199,.2)}
+.cta h2{margin:0 0 6px;font-size:24px}.cta .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:24px 22px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="../../de/" aria-label="BoundlessCAD home"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#7FD1C7" stroke-width="4" stroke-linecap="round" stroke-dasharray="118 52"/><path d="M24 22c-3 0-5 3-5 6 0 5 2 7 3 11 1 4 2 7 3.5 7s2.5-3 3.2-6.5c.6-1.8 1.4-2.5 3.3-2.5s2.7.7 3.3 2.5c.7 3.5 1.7 6.5 3.2 6.5S43 43 44 39c1-4 3-6 3-11 0-3-2-6-5-6-2.5 0-4 1.6-9 1.6S26.5 22 24 22z" fill="#fff"/></svg><span>Boundless<b>CAD</b></span></a>
+  <nav><a class="btn ghost" href="../../cases/">3D-Fälle</a><a class="btn" href="../../de/">Erster Fall kostenlos →</a></nav>
+</div></header>
+
+<article>
+  <div class="eyebrow">Ratgeber für Dentallabore</div>
+  <h1>CAD-Outsourcing in der Zahntechnik: <span class="serif">ein praktischer Leitfaden.</span></h1>
+  <p class="meta">Von BoundlessCAD · Stand 29. November 2026 · 6 Min. Lesezeit</p>
+
+  <div class="tldr"><b>Kurz gesagt</b>
+    <ul>
+      <li>Beim CAD-Outsourcing gibt das Labor nur den Konstruktionsschritt in exocad ab – Scannen, Fräsen, Drucken und Finish bleiben im Haus.</li>
+      <li>Am sinnvollsten ist es als Überlauf: Spitzenwochen, Urlaub, Krankheit, unbesetzte Stellen oder seltene Fallarten.</li>
+      <li>Bestehen Sie auf dem kompletten exocad-Projekt, nicht nur der STL – dann prüfen Sie jeden Schritt selbst, bevor gefräst wird.</li>
+    </ul>
+  </div>
+
+  <h2>Was ist CAD-Outsourcing in der Zahntechnik?</h2>
+  <p>Externe Konstruktion trennt das Design von der Produktion. Ihr Labor sendet Intraoral- oder Modellscans und den Auftrag, ein externer Konstrukteur baut die Versorgung in exocad DentalCAD nach Ihren Parametern, und Sie erhalten produktionsfertige Dateien zurück. Gefräst, gedruckt, gesintert und verblendet wird weiter bei Ihnen.</p>
+  <p>Für viele Labore ist die Konstruktion heute der Engpass: Scanner und Fräsen laufen, aber erfahrene CAD-Techniker sind schwer zu finden und monatelang gesucht. Genau dort setzt Outsourcing an.</p>
+
+  <h2>Wann lohnt sich externe Konstruktion?</h2>
+  <ul class="b">
+    <li><b>Spitzenwochen:</b> Ein Labor, das auf die Spitze hin besetzt ist, hat in normalen Wochen einen leeren Platz. Wer auf den Durchschnitt besetzt, gibt den Überlauf nach außen.</li>
+    <li><b>Urlaub und Krankheit:</b> Fälle bleiben nicht liegen, wenn ein Konstrukteur ausfällt.</li>
+    <li><b>Offene Stelle:</b> Als Überbrückung, bis ein neuer CAD-Techniker eingearbeitet ist – nicht als Ersatz für Ihr Team.</li>
+    <li><b>Seltene Fallarten:</b> Vollbögen auf Implantaten oder Bohrschablonen, die Ihr Team nur gelegentlich konstruiert.</li>
+  </ul>
+  <p>Ob sich das rechnet, können Sie mit unserem <a class="in" href="../../for/">Rechner „Einstellen vs. Auslagern“</a> grob abschätzen.</p>
+
+  <h2>Was lässt sich auslagern?</h2>
+  <ul class="b">
+    <li>Kronen, Käppchen, Inlays, Onlays und Veneers (vollanatomisch oder mit Cut-back)</li>
+    <li>Brücken, auch weitspannige und segmentierte</li>
+    <li>Implantatkronen, verschraubte Arbeiten und individuelle Abutments</li>
+    <li>Vollbögen auf Implantaten (z. B. All-on-4 / All-on-6) und Implantatbrücken</li>
+    <li>Aufbissschienen</li>
+    <li>Bohrschablonen, zahn- und schleimhautgetragen</li>
+  </ul>
+
+  <h2>Der größte Einwand: Kontrolle</h2>
+  <p>„Wenn der Konstrukteur nicht in meinem Labor sitzt, kann ich die Zwischenschritte nicht prüfen.“ Das stimmt nur, wenn Sie ausschließlich STL-Dateien bekommen. Mit dem kompletten exocad-Projekt öffnet Ihr Team den Fall selbst und prüft:</p>
+  <ul class="b">
+    <li>Präparationsgrenze im Querschnitt – nicht nur die automatische Randerkennung</li>
+    <li>Approximal- und Okklusalkontakte</li>
+    <li>Mindeststärken passend zum Material und Verbinderquerschnitte</li>
+    <li>Emergenzprofil und Schraubenkanal bei Implantaten</li>
+  </ul>
+  <p>Passt etwas nicht, ändern Sie es direkt oder schicken es zur Korrektur zurück. Wie das aussieht, zeigen unsere Fälle in der <a class="in" href="../../cases/">3D-Fallbibliothek</a>.</p>
+
+  <h2>Was kostet CAD-Outsourcing?</h2>
+  <p>Kronen und Brücken werden üblicherweise pro Einheit abgerechnet, Vollbögen und Bohrschablonen pro Kiefer oder Fall. Zum Vergleich unsere aktuellen Preise:</p>
+  <div class="tw"><table>
+    <tr><th>Konstruktion</th><th>Preis</th></tr>
+    <tr><td>Krone, Käppchen, Inlay/Onlay, Veneer, Brückenglied</td><td>6,40 USD / Einheit</td></tr>
+    <tr><td>Implantatkrone oder individuelles Abutment</td><td>9,10 USD / Einheit</td></tr>
+    <tr><td>Vollbogen auf Implantaten</td><td>88 USD / Kiefer</td></tr>
+    <tr><td>Aufbissschiene</td><td>12 USD / Einheit</td></tr>
+    <tr><td>Bohrschablone</td><td>ab 86,50 USD</td></tr>
+    <tr><td>Erster Fall</td><td>kostenlos</td></tr>
+  </table></div>
+  <p>Achten Sie beim Vergleich darauf, was enthalten ist: Korrekturen, Lieferung des exocad-Projekts und ob Ihre eigenen Konstruktionsparameter angewendet werden.</p>
+
+  <h2>Welche Daten Sie senden sollten</h2>
+  <h3>Scans</h3>
+  <ul class="b"><li>Präparierter Kiefer und Gegenkiefer (STL oder PLY)</li><li>Bissregistrierung bzw. Bukkalscan</li><li>oder das komplette exocad-Projekt</li></ul>
+  <h3>Implantatfälle</h3>
+  <ul class="b"><li>Implantatsystem und Plattform</li><li>verwendeter Scanbody</li><li>gewünschte Ti-Basis, verschraubt oder zementiert</li></ul>
+  <h3>Ihre Parameter</h3>
+  <ul class="b"><li>Material und Farbe</li><li>Zementspalt und Mindeststärke</li><li>Verbinderquerschnitte, bevorzugte Zahnbibliothek</li></ul>
+  <p>Verwenden Sie immer einen Fallcode statt des Patientennamens. Vor dem Versand lohnt sich ein kurzer Blick mit unserem kostenlosen <a class="in" href="../../check/de/">STL-Check</a> – er findet Löcher, falsche Einheiten und gekippte Normalen direkt im Browser, ohne Upload.</p>
+
+  <h2>Checkliste: einen externen Konstrukteur prüfen</h2>
+  <ol class="b">
+    <li><b>Testfall an echter Arbeit.</b> Ein kostenloser erster Fall sagt mehr als jedes Portfolio.</li>
+    <li><b>Im 3D prüfen.</b> Ränder, Kontakte, Okklusion und Mindeststärken im Projekt oder in einer 3D-Ansicht kontrollieren.</li>
+    <li><b>Wurden Ihre Regeln eingehalten?</b> Zementspalt, Verbinder und Bibliothek müssen zu Ihren Vorgaben passen.</li>
+    <li><b>Rückgabezeit und Korrekturen klären</b> – auch für Wochenenden und Feiertage.</li>
+    <li><b>Datenschutz.</b> Anonymisierte Dateien, White-Label-Lieferung, kein Kontakt zu Ihren Kunden.</li>
+  </ol>
+
+  <h2>Häufige Fragen</h2>
+  <h3>Was bedeutet CAD-Outsourcing in der Zahntechnik?</h3>
+  <p>Das Labor scannt, fräst, druckt und finisht weiter selbst, gibt aber den Konstruktionsschritt in exocad DentalCAD an einen externen Konstrukteur ab. Es sendet Scans und Auftrag und erhält produktionsfertige STL-Dateien und das exocad-Projekt zurück.</p>
+  <h3>Was kostet externe exocad-Konstruktion?</h3>
+  <p>Abgerechnet wird meist pro Einheit bei Kronen und Brücken und pro Kiefer oder Fall bei Vollbögen und Bohrschablonen. Bei BoundlessCAD: Krone/Brückenglied 6,40 USD, Implantatkrone oder individuelles Abutment 9,10 USD, Vollbogen auf Implantaten 88 USD pro Kiefer, Aufbissschiene 12 USD, Bohrschablone ab 86,50 USD. Der erste Fall ist kostenlos.</p>
+  <h3>Verliert das Labor die Kontrolle über die Konstruktion?</h3>
+  <p>Nicht, wenn das komplette exocad-Projekt mitgeliefert wird. Dann kann das eigene Team Ränder, Kontakte, Okklusion und Mindeststärken selbst öffnen, prüfen und vor dem Fräsen anpassen.</p>
+  <h3>Welche Dateien braucht ein externer Konstrukteur?</h3>
+  <p>Präparierten Kiefer, Gegenkiefer und Bissregistrierung als STL oder PLY oder ein komplettes exocad-Projekt, dazu Zahnnummern, Art der Versorgung, Material und Farbe. Bei Implantaten zusätzlich Implantatsystem, Plattform und Scanbody. Statt Patientennamen nur einen Fallcode verwenden.</p>
+  <h3>Ist CAD-Outsourcing ein Ersatz für eigene Konstrukteure?</h3>
+  <p>Für die meisten Labore nicht. Sinnvoll ist es als Überlauf-Kapazität für Spitzenwochen, Urlaub und Krankheit, als Überbrückung bis eine offene Stelle besetzt ist, oder für seltene Fallarten wie Vollbögen und Bohrschablonen.</p>
+
+  <div class="cta">
+    <h2>Testen Sie es an Ihrem nächsten Fall</h2>
+    <p>Schicken Sie uns einen echten Fall – wir konstruieren ihn kostenlos und liefern STL plus komplettes exocad-Projekt, meist bis zum nächsten Morgen.</p>
+    <div class="row"><a class="btn" href="mailto:boundlesscad.design@gmail.com?subject=Kostenloser%20Testfall">E-Mail an boundlesscad.design@gmail.com →</a><a class="btn ghost" href="../../de/">Mehr über BoundlessCAD</a></div>
+  </div>
+</article>
+<footer><a href="../../de/">Deutsch</a> · <a href="../">Guide (English)</a> · <a href="../../cases/">3D-Fälle</a> · <a href="../../for/">Rechner: Einstellen vs. Auslagern</a><br>© 2026 BoundlessCAD · exocad Konstruktion für Dentallabore · boundlesscad.design@gmail.com · exocad und DentalCAD sind Marken der exocad GmbH.</footer>
+</body>
+</html>
