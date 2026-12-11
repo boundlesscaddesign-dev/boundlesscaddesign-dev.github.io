@@ -1,12 +1,12 @@
 # BoundlessCAD
 
-> BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project in 24–48 hours. The first case is designed free.
+> BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project in 24–48 hours. The first case is designed at 50% off.
 
 Key facts:
 - Service: outsourced / remote dental CAD design in exocad DentalCAD for dental labs and clinics (white-label).
 - Turnaround: 24–48 hours for standard crowns and bridges; full-arch and guide cases scheduled on agreement.
 - Pricing (per unit, USD): crowns, copings, veneers and bridge units $6.40; implant crowns and custom abutments $9.10; full-arch implant prosthesis $88 per arch; night guards / splints $12; surgical guides from $86.50. Volume pricing for labs sending 100+ units a month.
-- First case: free, so a lab can judge quality on a real job.
+- First case: 50% off (half the list price), so a lab can judge quality on a real job.
 - Overnight option: crowns and bridges received by 18:00 (lab's local time) can be ready by 08:00 next morning; full-arch and guides scheduled per case.
 - Monthly Design Seat plans (USD): Seat 50 = $290 (50 credits, $5.80/unit), Seat 100 = $549 (100 credits, $5.49/unit), Seat 250 = $1,290 (250 credits, $5.16/unit). 1 credit = 1 crown/bridge unit; implant crown or custom abutment = 1.5; night guard = 2; full-arch = 14 per arch; unused credits roll over one month; cancel anytime.
 - Free design review: labs can send one of their own exocad designs for a free written check of margins, contacts, occlusion, thickness and connectors (48 h).
