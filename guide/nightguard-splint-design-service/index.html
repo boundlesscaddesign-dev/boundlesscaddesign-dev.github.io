@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night Guard and Splint Design Service for Dental Labs and Clinics — BoundlessCAD</title>
+<meta name="description" content="Night guard and occlusal splint design service: what to send (upper and lower scans, bite), design choices and checks before printing or milling. $10 per splint.">
+<link rel="canonical" href="https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/">
+<meta property="og:title" content="Night Guard and Splint Design Service for Dental Labs and Clinics">
+<meta property="og:description" content="What a splint designer needs, design choices, and what to check before you print or mill. $10 per splint.">
+<meta property="og:image" content="https://boundlesscaddesign-dev.github.io/img/case15_full.jpg">
+<meta property="og:url" content="https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1826">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../cases/shared.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Night Guard and Splint Design Service for Dental Labs and Clinics", "description": "Night guard and occlusal splint design service: what to send (upper and lower scans, bite), design choices and checks before printing or milling. $10 per splint.", "author": {"@type": "Organization", "name": "BoundlessCAD", "url": "https://boundlesscaddesign-dev.github.io/"}, "publisher": {"@type": "Organization", "name": "BoundlessCAD", "url": "https://boundlesscaddesign-dev.github.io/"}, "datePublished": "2026-12-20", "dateModified": "2026-12-20", "mainEntityOfPage": "https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/", "image": "https://boundlesscaddesign-dev.github.io/img/case15_full.jpg", "inLanguage": "en"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What files do you need to design a night guard?", "acceptedAnswer": {"@type": "Answer", "text": "Scans of the upper and lower arch as STL or PLY, a bite registration or bite scan in the position you want the splint made for, the arch the splint is for, the material and printer or mill you will use, and any notes such as flat plane, canine guidance or thickness."}}, {"@type": "Question", "name": "Can the splint be printed or milled in my own lab or clinic?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You receive a print- or mill-ready STL for the splint. You choose the material (for example a printable splint resin or milled PMMA) and produce it on your own equipment."}}, {"@type": "Question", "name": "How much does night guard design cost?", "acceptedAnswer": {"@type": "Answer", "text": "BoundlessCAD designs night guards and splints for $10 each. The first case is 50% off, and you pay only after you approve the design."}}, {"@type": "Question", "name": "How fast is the turnaround?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within 24–48 hours, confirmed before we start the case, depending on the queue and the complexity of the splint."}}, {"@type": "Question", "name": "Do you decide the occlusal scheme?", "acceptedAnswer": {"@type": "Answer", "text": "The treating dentist does. We design to your instructions (for example a flat anterior plane with canine guidance) and flag anything in the scans that looks unclear before we finish the design."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BoundlessCAD", "item": "https://boundlesscaddesign-dev.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://boundlesscaddesign-dev.github.io/guide/"}, {"@type": "ListItem", "position": 3, "name": "Night guard and splint design service", "item": "https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/"}]}]}
+</script>
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,24,38,.85);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:0 auto;padding:0 22px;height:66px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.bar nav{display:flex;gap:8px}
+article{max-width:760px;margin:0 auto;padding:56px 22px 40px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.07;letter-spacing:-1.3px;margin:14px 0 16px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:30px}
+.tldr{background:var(--panel);border:1px solid rgba(127,209,199,.25);border-radius:18px;padding:22px 24px;margin:0 0 34px}
+.tldr b{color:var(--mint)}
+.tldr ul{margin:10px 0 0 18px;display:grid;gap:6px;color:#dce7ee}
+h2{font-size:27px;letter-spacing:-.5px;margin:42px 0 12px}
+h3{font-size:19px;margin:24px 0 8px;color:var(--mint)}
+p,li{color:#c9d6df;font-size:16.5px;line-height:1.7}
+p{margin:0 0 14px}
+ul.b,ol.b{margin:0 0 16px 22px;display:grid;gap:6px}
+table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--mint);font-size:13px;letter-spacing:1px;text-transform:uppercase}
+td{color:#dce7ee}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+a.in{color:var(--teal);font-weight:700;border-bottom:1px solid rgba(127,209,199,.4)}
+.cta{margin:46px 0 10px;padding:28px;border-radius:20px;background:linear-gradient(135deg,#12324a,#0f2033);border:1px solid rgba(127,209,199,.2)}
+.cta h2{margin:0 0 6px;font-size:24px}.cta .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:24px 22px;color:var(--muted);font-size:13px;text-align:center}
+.ck{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.ck li{position:relative;padding-left:30px}
+.ck li:before{content:"";position:absolute;left:2px;top:6px;width:15px;height:15px;border:2px solid var(--mint);border-radius:4px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="../../" aria-label="BoundlessCAD home"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#7FD1C7" stroke-width="4" stroke-linecap="round" stroke-dasharray="118 52"/><path d="M24 22c-3 0-5 3-5 6 0 5 2 7 3 11 1 4 2 7 3.5 7s2.5-3 3.2-6.5c.6-1.8 1.4-2.5 3.3-2.5s2.7.7 3.3 2.5c.7 3.5 1.7 6.5 3.2 6.5S43 43 44 39c1-4 3-6 3-11 0-3-2-6-5-6-2.5 0-4 1.6-9 1.6S26.5 22 24 22z" fill="#fff"/></svg><span>Boundless<b>CAD</b></span></a>
+  <nav><a class="btn ghost" href="../../cases/">3D cases</a><a class="btn" href="../../send/">First case 50% off →</a></nav>
+</div></header>
+
+<article>
+  <div class="eyebrow">Guide for dental labs and clinics</div>
+  <h1>Night guard and splint design service: <span class="serif">what to send, what to check.</span></h1>
+  <p class="meta">By BoundlessCAD · Updated 20 December 2026 · 5 min read</p>
+
+  <div class="tldr"><b>In short</b>
+    <ul>
+      <li>You scan, we design, you print or mill: a night guard needs two arch scans and a reliable bite, nothing more.</li>
+      <li>The dentist decides the occlusal scheme and thickness; the designer turns those instructions into a clean, printable splint.</li>
+      <li>$10 per splint, first case 50% off, and you pay only after you approve the design.</li>
+    </ul>
+  </div>
+
+  <p>Night guards and occlusal splints are some of the simplest appliances to design digitally, and some of the easiest to get wrong when the bite or the thickness is left to chance. Clinics with an in-office printer often make them in-house but have no time to design them between patients. A remote design service closes that gap: you send the scans, you get back a splint file ready for your printer or mill.</p>
+
+  <h2>What to send for a night guard or splint</h2>
+  <div class="tw"><table>
+    <tr><th>Data</th><th>Format</th><th>Why it matters</th></tr>
+    <tr><td>Scan of the arch the splint is for</td><td>STL / PLY</td><td>The intaglio is designed on this surface. Include the full vestibule and enough gingiva to define the extension.</td></tr>
+    <tr><td>Scan of the opposing arch</td><td>STL / PLY</td><td>Needed to design the occlusal surface against the antagonist.</td></tr>
+    <tr><td>Bite registration or bite scan</td><td>STL / PLY</td><td>Sets the jaw relation the splint is made for. Say whether it is habitual, a deprogrammed position or a centric-relation record.</td></tr>
+    <tr><td>Splint type and scheme</td><td>Short written note</td><td>Hard or soft, flat plane, canine guidance, full-coverage or partial, upper or lower.</td></tr>
+    <tr><td>Material and production</td><td>Printer or mill, material name</td><td>Thickness limits and layer orientation depend on the material you use.</td></tr>
+  </table></div>
+  <p>Always use a case code instead of the patient's name. Our <a class="in" href="../../send/">Send a case</a> page has a one-minute digital prescription with an FDI tooth chart.</p>
+
+  <h2>Design choices the dentist makes</h2>
+  <ul class="b">
+    <li><b>Arch:</b> upper splints cover the palate and are usually better tolerated in the morning; lower splints are smaller and leave the tongue space free.</li>
+    <li><b>Coverage:</b> full-coverage appliances protect all teeth; partial designs are used for specific problems such as anterior deprogramming.</li>
+    <li><b>Occlusal scheme:</b> a flat plane with even contacts on the opposing cusps, often with canine guidance in excursions, is the most common choice for a stabilisation splint.</li>
+    <li><b>Thickness:</b> enough material to survive grinding (typically in the range of 1.5–3 mm in the occlusal area, depending on the material) without making the bite too open.</li>
+  </ul>
+
+  <h2>How the design is made</h2>
+  <ol class="b">
+    <li><b>Check the scans.</b> Both arches complete, bite aligned, no holes where the splint will sit.</li>
+    <li><b>Set the insertion direction and block out undercuts.</b> The splint should seat with light finger pressure and have enough retention without locking.</li>
+    <li><b>Define the extension.</b> Margin height on the buccal and lingual (or palatal) side, with smooth, rounded edges.</li>
+    <li><b>Build the occlusal surface.</b> Thickness and contact scheme as you specified, checked against the antagonist.</li>
+    <li><b>Export.</b> A print- or mill-ready STL, with a short note on the orientation we assumed.</li>
+  </ol>
+
+  <h2>Checklist before you print or mill</h2>
+  <ul class="ck">
+    <li><b>Seating:</b> the splint sits on the scan without rocking and without forcing past undercuts.</li>
+    <li><b>Contacts:</b> even contacts on the intended teeth, no heavy single points, free excursions as prescribed.</li>
+    <li><b>Thickness:</b> minimum thickness respected everywhere, including over deep fissures and at the margin.</li>
+    <li><b>Edges:</b> margins smooth and not over-extended into the vestibule or onto the soft tissue.</li>
+    <li><b>Orientation and supports:</b> print orientation chosen so the intaglio is not on a support surface.</li>
+    <li><b>Labelling:</b> case code and arch marked, so it cannot be mixed up.</li>
+  </ul>
+  <p>For general rules on working with a remote designer, see the <a class="in" href="../dental-cad-outsourcing-checklist/">dental CAD outsourcing checklist</a>.</p>
+
+  <h2>Price and turnaround</h2>
+  <p>We design night guards and splints for <b>$10 each</b>. The first case is 50% off and you pay only after you approve the design; redesigns are free until you do. Turnaround is usually within 24–48 hours and is confirmed before we start. Prices for crowns, implant work and full-arch are on the <a class="in" href="../exocad-design-price-per-unit/">design price per unit</a> page.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What files do you need to design a night guard?</h3>
+  <p>Scans of the upper and lower arch as STL or PLY, a bite registration or bite scan in the position you want the splint made for, the arch the splint is for, the material and printer or mill you will use, and any notes such as flat plane, canine guidance or thickness.</p>
+  <h3>Can the splint be printed or milled in my own lab or clinic?</h3>
+  <p>Yes. You receive a print- or mill-ready STL for the splint. You choose the material (for example a printable splint resin or milled PMMA) and produce it on your own equipment.</p>
+  <h3>How much does night guard design cost?</h3>
+  <p>BoundlessCAD designs night guards and splints for $10 each. The first case is 50% off, and you pay only after you approve the design.</p>
+  <h3>How fast is the turnaround?</h3>
+  <p>Usually within 24–48 hours, confirmed before we start the case, depending on the queue and the complexity of the splint.</p>
+  <h3>Do you decide the occlusal scheme?</h3>
+  <p>The treating dentist does. We design to your instructions (for example a flat anterior plane with canine guidance) and flag anything in the scans that looks unclear before we finish the design.</p>
+
+  <div class="cta">
+    <h2>Send your next night guard</h2>
+    <p>Send both arch scans and the bite — we design the first splint at 50% off, and you pay only after you approve it.</p>
+    <div class="row"><a class="btn" href="../../send/">Send a case →</a><a class="btn ghost" href="../../cases/">See our 3D cases</a></div>
+  </div>
+</article>
+<footer><a href="../">Guide: outsourcing exocad design</a> · <a href="../exocad-design-price-per-unit/">exocad design price per unit</a> · <a href="../dental-cad-outsourcing-checklist/">Dental CAD outsourcing checklist</a> · <a href="../surgical-guide-design-service/">Surgical guide design</a> · <a href="../../cases/">3D cases</a><br>© 2026 BoundlessCAD · Remote exocad design for dental labs · boundlesscad.design@gmail.com · exocad and DentalCAD are trademarks of exocad GmbH.</footer>
+</body>
+</html>
