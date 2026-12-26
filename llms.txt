@@ -1,12 +1,12 @@
 # BoundlessCAD
 
-> BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project in 24–48 hours. The first case is designed at 50% off.
+> BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project, usually within 12–48 hours depending on the case. The first case is designed at 50% off.
 
 Key facts:
 - Service: outsourced / remote dental CAD design in exocad DentalCAD for dental labs and clinics (white-label).
-- Turnaround: 24–48 hours for standard crowns and bridges; full-arch and guide cases scheduled on agreement.
-- Pricing (per unit, USD): crowns, copings, veneers and bridge units $6.40; implant crowns and custom abutments $9.10; full-arch implant prosthesis $88 per arch; night guards / splints $12; surgical guides from $86.50. Volume pricing for labs sending 100+ units a month.
-- First case: 50% off (half the list price), so a lab can judge quality on a real job.
+- Turnaround: usually 12–24 hours for crowns, bridges and implant restorations; full-arch, dentures and splints usually 24–48 hours. Always confirmed before a case starts.
+- Pricing (per unit, USD): crowns, copings, veneers, inlays/onlays and bridge units $5 ($4 from 20 units a week); implant crowns and custom abutments $8; full-arch implant prosthesis $88 per arch ($170 both arches); night guards / splints $10; full dentures $35 per arch; partial dentures $4 per unit; DSD mock-up / wax-up $15 per arch; printable models $5 per arch; surgical guides from $60.
+- First case: 50% off (half the list price); the client pays only after approving the design.
 - Overnight option: crowns and bridges received by 18:00 (lab's local time) can be ready by 08:00 next morning; full-arch and guides scheduled per case.
 - Monthly Design Seat plans (USD): Seat 50 = $290 (50 credits, $5.80/unit), Seat 100 = $549 (100 credits, $5.49/unit), Seat 250 = $1,290 (250 credits, $5.16/unit). 1 credit = 1 crown/bridge unit; implant crown or custom abutment = 1.5; night guard = 2; full-arch = 14 per arch; unused credits roll over one month; cancel anytime.
 - Free design review: labs can send one of their own exocad designs for a free written check of margins, contacts, occlusion, thickness and connectors (48 h).
@@ -26,6 +26,18 @@ Key facts:
 - [Free design review](https://boundlesscaddesign-dev.github.io/review/): free second-opinion check of a lab's own design
 - [Refer a lab](https://boundlesscaddesign-dev.github.io/refer/): referral program, 10 free credits each
 - [Guide: outsourcing exocad design](https://boundlesscaddesign-dev.github.io/guide/): how remote dental CAD design works, what it costs, what to send, how to judge a design studio
+
+- [Startseite (Deutsch)](https://boundlesscaddesign-dev.github.io/de/): exocad design service in German
+
+## Guides
+- [exocad design price per unit](https://boundlesscaddesign-dev.github.io/guide/exocad-design-price-per-unit/)
+- [Night guard and splint design](https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/) · [Deutsch: Aufbissschiene Konstruktion](https://boundlesscaddesign-dev.github.io/guide/aufbissschiene-konstruktion/)
+- [Full-arch implant design (All-on-4 / All-on-6)](https://boundlesscaddesign-dev.github.io/guide/full-arch-implant-design-service/)
+- [Surgical guide design](https://boundlesscaddesign-dev.github.io/guide/surgical-guide-design-service/)
+- [Digital denture design](https://boundlesscaddesign-dev.github.io/guide/digital-denture-design-service/)
+- [DSD mock-up and printable model design](https://boundlesscaddesign-dev.github.io/guide/dsd-mockup-printable-model-design-service/)
+- [Design for in-office 3D printers and mills](https://boundlesscaddesign-dev.github.io/guide/in-office-3d-printer-mill-dental-design-service/)
+- [Dental CAD outsourcing checklist](https://boundlesscaddesign-dev.github.io/guide/dental-cad-outsourcing-checklist/)
 
 ## For milling centres
 - White-label design partner program (design + milling under the centre's own brand, overnight, margin calculator): https://boundlesscaddesign-dev.github.io/partner/
