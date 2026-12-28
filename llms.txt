@@ -33,7 +33,7 @@ Key facts:
 - [Night guard and splint design](https://boundlesscaddesign-dev.github.io/guide/nightguard-splint-design-service/) · [Deutsch: Aufbissschiene Konstruktion](https://boundlesscaddesign-dev.github.io/guide/aufbissschiene-konstruktion/) · [Español: férulas de descarga](https://boundlesscaddesign-dev.github.io/guide/ferula-de-descarga-diseno-cad/)
 - [Full-arch implant design (All-on-4 / All-on-6)](https://boundlesscaddesign-dev.github.io/guide/full-arch-implant-design-service/)
 - [Surgical guide design](https://boundlesscaddesign-dev.github.io/guide/surgical-guide-design-service/)
-- [Digital denture design](https://boundlesscaddesign-dev.github.io/guide/digital-denture-design-service/)
+- [Digital denture design](https://boundlesscaddesign-dev.github.io/guide/digital-denture-design-service/) · [Deutsch: Digitale Prothese konstruieren](https://boundlesscaddesign-dev.github.io/guide/digitale-prothese-konstruktion/)
 - [DSD mock-up and printable model design](https://boundlesscaddesign-dev.github.io/guide/dsd-mockup-printable-model-design-service/)
 - [Design for in-office 3D printers and mills](https://boundlesscaddesign-dev.github.io/guide/in-office-3d-printer-mill-dental-design-service/)
 - [Dental CAD outsourcing checklist](https://boundlesscaddesign-dev.github.io/guide/dental-cad-outsourcing-checklist/)
