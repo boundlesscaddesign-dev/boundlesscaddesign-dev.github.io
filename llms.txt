@@ -7,7 +7,7 @@ Key facts:
 - Turnaround: usually 12–24 hours for crowns, bridges and implant restorations; full-arch, dentures and splints usually 24–48 hours. Always confirmed before a case starts.
 - Pricing (per unit, USD): crowns, copings, veneers, inlays/onlays and bridge units $5 ($4 from 20 units a week); implant crowns and custom abutments $8; full-arch implant prosthesis $88 per arch ($170 both arches); night guards / splints $10; full dentures $35 per arch; partial dentures $4 per unit; DSD mock-up / wax-up $15 per arch; printable models $5 per arch; surgical guides from $60.
 - First case: 50% off (half the list price); the client pays only after approving the design.
-- Monthly Design Seat plans (USD): Seat 50 = $290 (50 credits, $5.80/unit), Seat 100 = $549 (100 credits, $5.49/unit), Seat 250 = $1,290 (250 credits, $5.16/unit). 1 credit = 1 crown/bridge unit; implant crown or custom abutment = 1.5; night guard = 2; full-arch = 14 per arch; unused credits roll over one month; cancel anytime.
+- Monthly packages of crown/bridge units (USD): 50 units = $225, 100 units = $425, 250 units = $1,000. Other work at list price. Unused units roll over one month; cancel anytime. Payment by PayPal.
 - Free design review: labs can send one of their own exocad designs for a free written check of margins, contacts, occlusion, thickness and connectors (48 h).
 - Referral program: when a referred lab places its first paid order, both labs get 10 free design credits.
 - Files accepted: intraoral or model scans as STL or PLY, or a complete exocad project, plus a prescription (teeth, restoration type, material, shade; for implants: system, platform and scan body).
