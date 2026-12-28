@@ -3,10 +3,11 @@
 > BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project, usually within 12–48 hours depending on the case. The first case is designed at 50% off.
 
 Key facts:
+- Experience: a team with more than 10 years of design work in exocad.
 - Service: outsourced / remote dental CAD design in exocad DentalCAD for dental labs and clinics (white-label).
 - Turnaround: usually 12–24 hours for crowns, bridges and implant restorations; full-arch, dentures and splints usually 24–48 hours. Always confirmed before a case starts.
 - Pricing (per unit, USD): crowns, copings, veneers, inlays/onlays and bridge units $5 ($4 from 20 units a week); implant crowns and custom abutments $8; full-arch implant prosthesis $88 per arch ($170 both arches); night guards / splints $10; full dentures $35 per arch; partial dentures $4 per unit; DSD mock-up / wax-up $15 per arch; printable models $5 per arch; surgical guides from $60.
-- First case: 50% off (half the list price); the client pays only after approving the design.
+- First case: 50% off (half the list price); the client checks the STL first, then pays by PayPal, then receives the complete exocad project.
 - Monthly packages of crown/bridge units (USD): 50 units = $225, 100 units = $425, 250 units = $1,000. Other work at list price. Unused units roll over one month; cancel anytime. Payment by PayPal.
 - Free design review: labs can send one of their own exocad designs for a free written check of margins, contacts, occlusion, thickness and connectors (48 h).
 - Referral program: when a referred lab places its first paid order, both labs get 10 free design credits.
@@ -46,3 +47,14 @@ Key facts:
 - STL Check in Spanish: https://boundlesscaddesign-dev.github.io/check/es/ · in German: https://boundlesscaddesign-dev.github.io/check/de/
 
 - [Margin Master](https://boundlesscaddesign-dev.github.io/margin/): free 3D game for dental technicians — trace the margin line on three preparations, accuracy scored in microns.
+
+## All other pages
+- [exocad Konstruktion Preis pro Einheit: Was Dentallabore 2026 zahlen — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/exocad-konstruktion-preis-pro-einheit/)
+- [Precio del diseño exocad por unidad: lo que pagan los laboratorios en 2026 — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/precio-diseno-exocad-por-unidad/)
+- [Checklist para subcontratar el diseño CAD dental: antes, durante y después — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/checklist-subcontratar-diseno-cad/)
+- [CAD-Outsourcing Checkliste für Dentallabore: vorher, während und nachher — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/checkliste-cad-outsourcing-dentallabor/)
+- [Diseño de prótesis completa sobre implantes (All-on-4 / All-on-6) para laboratorios — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/diseno-protesis-completa-implantes/)
+- [Full-Arch Implantat Konstruktion (All-on-4 / All-on-6) für Dentallabore — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/full-arch-implant-konstruktion/)
+- [Diseño de guías quirúrgicas para laboratorios y clínicas dentales — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/diseno-guias-quirurgicas/)
+- [Bohrschablone Konstruktion: Leitfaden für Dentallabore und Praxen — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/bohrschablone-konstruktion/)
+- [CAD-Outsourcing in der Zahntechnik: Leitfaden für Dentallabore — BoundlessCAD](https://boundlesscaddesign-dev.github.io/guide/zahntechnik-cad-outsourcing/)
