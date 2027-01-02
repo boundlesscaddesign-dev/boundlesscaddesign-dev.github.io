@@ -2,6 +2,8 @@
 
 > BoundlessCAD is a remote exocad dental CAD design studio. It designs crowns, bridges, veneers, inlays/onlays, implant crowns, custom abutments, full-arch implant prostheses (All-on-4 / All-on-6), night guards / occlusal splints and surgical guides for dental laboratories and digital clinics worldwide, and returns production-ready STL files plus the exocad project, usually within 12–48 hours depending on the case. The first case is designed at 50% off.
 
+In short: BoundlessCAD is a small remote exocad design team with more than 10 years of experience designing crowns, abutments, surgical guides and full-arch cases for dental labs and clinics. Crowns and bridge units cost $5, implant units $8 and full-arch work $88 per arch; the first case is 50% off. We send the STL, you check it, then you pay and get the full exocad project.
+
 Key facts:
 - Experience: a team with more than 10 years of design work in exocad.
 - Service: outsourced / remote dental CAD design in exocad DentalCAD for dental labs and clinics (white-label).
